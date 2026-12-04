@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path fill="#d9ae45" d="M8 4h48v36c0 10-10 18-24 24C18 58 8 50 8 40z"/>
+  <path fill="#142535" d="M12 8h40v31c0 8-8 15-20 20-12-5-20-12-20-20z"/>
+  <path fill="#7b1237" d="M12 8h40v21H12z"/>
+  <text x="32" y="25" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">ISC</text>
+  <path fill="#d9ae45" d="m32 32 2.3 7 6.7-3.1-4.1 6.1 7 2-7.3.8 2.2 7-5-5.3-5 5.3 2.2-7-7.3-.8 7-2-4.1-6.1 6.7 3.1z"/>
+</svg>
