@@ -1,0 +1,46 @@
+INSTITUTO SANTA CLARA — PROTOTIPO COMPLETO DE REDISEÑO
+====================================================
+
+INICIO: Abre index.html con un navegador. Todas las páginas enlazan entre sí.
+
+PÁGINAS INCLUIDAS
+- index.html
+- nuestro-instituto.html
+- carreras.html
+- informatica.html
+- asistente-bilingue.html
+- ciencias-humanidades.html
+- educacion-basica.html
+- pastoral.html
+- admisiones.html
+- instalaciones.html
+- contacto.html
+
+ESTRUCTURA
+- assets/css/style.css : estilos, variables institucionales y adaptación móvil
+- assets/js/site.js : inicialización aislada del menú, cronología, fotos, recorrido, contador y formulario
+- assets/img/escudo-isc.webp : escudo institucional
+- sitemap.xml : páginas públicas del sitio
+
+FOTOGRAFÍAS
+Las fotografías WebP del sitio tienen texto alternativo, dimensiones explícitas y carga diferida cuando no son la imagen principal.
+
+DATOS QUE NO SE HAN INVENTADO
+- Historia, año de inicio de labores, misión y visión: integrados desde la web institucional original (https://institutosantaclara.edu.hn/institucional/).
+- Lema, identidad y principios: tomados de https://institutosantaclara.edu.hn/identidad-isc/ y https://institutosantaclara.edu.hn/pastoral/.
+- Oferta académica: actualizada según https://institutosantaclara.edu.hn/elementor-15703/. La carrera Asistente Ejecutivo Bilingüe no aparece en esa oferta publicada y por eso no se presenta como programa confirmado.
+- Contacto y horario: datos publicados en la web institucional original. Los requisitos de admisión y cualquier información posterior que no aparezca en la fuente siguen pendientes de confirmación.
+
+FORMULARIO DE PREMATRÍCULA
+Está diseñado, valida los campos en el navegador y muestra resultados de DEMOSTRACIÓN. No guarda ni envía datos personales, no puede registrar prematrículas reales todavía. Antes de ponerlo en producción se necesita backend o un proveedor autorizado, protección antispam, política de privacidad, controles de seguridad y confirmación del equipo administrativo.
+
+NOTAS DE IMPLEMENTACIÓN
+- Funciona como archivos HTML estáticos; las fuentes web necesitan conexión a internet. Hay fuentes de respaldo.
+- Menú móvil, efectos de entrada, scroll y una línea del tiempo interactiva de demostración.
+- Recomendado publicar inicialmente en un entorno de prueba, no sustituir la web actual hasta validación institucional.
+- El logo original puede tener margen transparente; se mantiene el archivo tal como fue proporcionado.
+
+PALETA DE COLORES (personalizable en :root, assets/css/style.css)
+Principal #071018 | Secundario #0D1925 | Panel #142535 | Dorado #D9AE45 | Rojo #BE2A3A | Verde #188C4E.
+Las páginas incluyen metadatos Open Graph, datos estructurados y URL canónica.
+El formulario es una demostración: NO envía datos ni guarda solicitudes.
