@@ -361,7 +361,7 @@
         : field.validity.customError
           ? field.validationMessage
         : field.validity.typeMismatch
-          ? 'Ingresa un correo electrónico válido.'
+          ? field.validationMessage
           : `Ingresa al menos ${field.minLength} caracteres.`;
       field.insertAdjacentElement('afterend', error);
       field.setAttribute('aria-describedby', error.id);

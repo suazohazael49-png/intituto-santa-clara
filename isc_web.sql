@@ -70,7 +70,7 @@ CREATE TABLE IF NOT EXISTS solicitudes_prematricula (
   nombre_estudiante  VARCHAR(150) NOT NULL,
   nombre_encargado   VARCHAR(150) NOT NULL,
   telefono           VARCHAR(30)  NOT NULL,
-  correo             VARCHAR(150) NOT NULL,
+  partida_nacimiento  VARCHAR(60)  NOT NULL,
   carrera_id         INT UNSIGNED NULL COMMENT 'NULL = «Otra opción / Consulta»',
   mensaje            TEXT         NULL,
   estado             ENUM('nueva','en_proceso','contactada','inscrita','descartada') NOT NULL DEFAULT 'nueva',
@@ -164,7 +164,7 @@ CREATE TABLE IF NOT EXISTS hitos_historia (
 -- 9. VISTA: prematrículas por atender (para el panel)
 -- ---------------------------------------------------------------------------
 CREATE OR REPLACE VIEW vista_prematriculas_pendientes AS
-SELECT s.id, s.nombre_estudiante, s.nombre_encargado, s.telefono, s.correo,
+SELECT s.id, s.nombre_estudiante, s.nombre_encargado, s.telefono, s.partida_nacimiento,
        COALESCE(c.nombre, 'Otra opción / Consulta') AS interes,
        s.estado, s.creado_en
 FROM solicitudes_prematricula s
