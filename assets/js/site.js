@@ -67,10 +67,10 @@
     if (!section) return;
 
     const events = [
-      { year: '1977', imgs: ['historia-bandera-estudiantes.webp', 'historia-entrada-anterior.webp'], title: 'La solicitud de fundación', desc: 'El padre Pedro Zavala solicitó a la madre regional Matilde Tapia Cervantes la presencia de hermanas para fundar el Instituto, a petición de las familias de la Escuela Nuestra Señora de La Merced.' },
+      { year: '1977', imgs: ['historia-bandera-estudiantes.webp'], title: 'La solicitud de fundación', desc: 'El padre Pedro Zavala solicitó a la madre regional Matilde Tapia Cervantes la presencia de hermanas para fundar el Instituto, a petición de las familias de la Escuela Nuestra Señora de La Merced.' },
       { year: 'EVOLUCIÓN', imgs: ['historia-encuentro-gimnasio.webp'], title: 'Inicio de las clases', desc: 'En 1978 se aprobó la solicitud mediante el acuerdo N° 136. Las clases comenzaron el 3 de febrero con 36 estudiantes de primer curso, en jornada vespertina y en el edificio de la Escuela Nuestra Señora de La Merced.' },
-      { year: 'CRECIMIENTO', imgs: ['historia-actividad-gimnasio.webp'], title: 'Primera piedra', desc: 'El 19 de marzo de 1979 se colocó la primera piedra del edificio del Instituto Santa Clara. El acto fue realizado por el padre Pedro Zavala.' },
-      { year: 'ACTUALIDAD', imgs: ['gimnasio-formacion.webp', 'campus-patio-soleado.webp', 'parque-verde.webp', 'campus-aulas.webp', 'campus-piscina-academia.webp', 'campus-patio-bancos.webp'], title: 'Formación integral', desc: 'La web institucional describe aulas, laboratorios, taller de actividades prácticas, sala audiovisual, biblioteca, salón de usos múltiples, capilla y áreas verdes.' }
+      { year: 'CRECIMIENTO', imgs: ['historia-encuentro-gimnasio.webp'], title: 'Primera piedra', desc: 'El 19 de marzo de 1979 se colocó la primera piedra del edificio del Instituto Santa Clara. El acto fue realizado por el padre Pedro Zavala.' },
+      { year: 'ACTUALIDAD', imgs: ['gimnasio-formacion.webp', 'campus-patio-soleado.webp', 'parque-verde.webp', 'campus-aulas.webp', 'campus-piscina-academia.webp', 'campus-patio-bancos.webp'], title: 'Formación integral', desc: 'El Instituto cuenta con aulas, laboratorios, espacios de actividades prácticas, biblioteca, salón de usos múltiples, capilla y áreas verdes.' }
     ];
     const photoDescriptions = {
       'historia-entrada-anterior.webp': 'Antigua entrada del Instituto Santa Clara.',
