@@ -390,7 +390,7 @@
       const data = new FormData(form);
       const lines = ['Hola, Instituto Santa Clara. Deseo solicitar información de prematrícula.', 'Estudiante: ' + data.get('student'), 'Padre, madre o encargado: ' + data.get('guardian'), 'Teléfono: ' + data.get('phone'), 'Grado o carrera: ' + data.get('career')];
       if (data.get('message')) lines.push('Consulta: ' + data.get('message'));
-      if (data.get('partida_nacimiento')) lines.push('Tengo disponible el número de partida de nacimiento para presentarlo por el medio seguro que indique el Instituto.');
+      lines.push('Número de partida de nacimiento del menor: ' + data.get('partida_nacimiento'));
       if (status) { status.textContent = 'Revisa y envía el mensaje en WhatsApp.'; status.className = 'form-notice good'; }
       window.location.href = 'https://wa.me/50499390738?text=' + encodeURIComponent(lines.join('\n'));
     });

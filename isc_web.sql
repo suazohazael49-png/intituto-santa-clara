@@ -70,7 +70,7 @@ CREATE TABLE IF NOT EXISTS solicitudes_prematricula (
   nombre_estudiante  VARCHAR(150) NOT NULL,
   nombre_encargado   VARCHAR(150) NOT NULL,
   telefono           VARCHAR(30)  NOT NULL,
-  partida_nacimiento  VARCHAR(60)  NULL,
+  partida_nacimiento  VARCHAR(60)  NOT NULL,
   carrera_id         INT UNSIGNED NULL COMMENT 'NULL = «Otra opción / Consulta»',
   mensaje            TEXT         NULL,
   estado             ENUM('nueva','en_proceso','contactada','inscrita','descartada') NOT NULL DEFAULT 'nueva',
