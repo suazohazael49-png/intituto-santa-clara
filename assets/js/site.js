@@ -330,6 +330,7 @@
     const status = $('#formStatus');
     const fields = $$('input, select, textarea', form);
     const phone = $('#phone', form);
+    form.querySelector('button[type=submit]').disabled = false;
 
     function validatePhone() {
       if (!phone || !phone.value.trim()) {
@@ -380,16 +381,18 @@
       if (invalidFields.length) {
         invalidFields.forEach(showError);
         if (status) {
-          status.textContent = `Revisa los ${invalidFields.length} campos marcados. Esta demostración no envía ni guarda información.`;
+          status.textContent = `Revisa los ${invalidFields.length} campos marcados. Verifica los datos antes de continuar.`;
           status.className = 'form-notice bad';
         }
         invalidFields[0].focus();
         return;
       }
-      if (status) {
-        status.textContent = 'Formulario validado correctamente. Modo demostración: no se enviaron ni guardaron tus datos.';
-        status.className = 'form-notice good';
-      }
+      const data = new FormData(form);
+      const lines = ['Hola, Instituto Santa Clara. Deseo solicitar información de prematrícula.', 'Estudiante: ' + data.get('student'), 'Padre, madre o encargado: ' + data.get('guardian'), 'Teléfono: ' + data.get('phone'), 'Grado o carrera: ' + data.get('career')];
+      if (data.get('message')) lines.push('Consulta: ' + data.get('message'));
+      if (data.get('partida_nacimiento')) lines.push('Tengo disponible el número de partida de nacimiento para presentarlo por el medio seguro que indique el Instituto.');
+      if (status) { status.textContent = 'Revisa y envía el mensaje en WhatsApp.'; status.className = 'form-notice good'; }
+      window.location.href = 'https://wa.me/50499390738?text=' + encodeURIComponent(lines.join('\n'));
     });
   }
 
