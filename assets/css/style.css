@@ -1208,3 +1208,11 @@ html[data-theme] .eyebrow-rule{background:var(--gold)}
   .olympiad-gallery{min-height:300px;border-radius:16px}
   .olympiad-placeholder strong{font-size:21px}
 }
+
+/* Historia ISC: navegación discreta, sin círculos grandes. */
+.timeline-points { gap: 6px; align-items: center; justify-content: center; }
+.timeline-points button, .timeline-points button.active { position: relative; width: 30px; height: 24px; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.timeline-points button::before, .timeline-points button.active::before { content: ""; position: absolute; left: 0; right: 0; top: 11px; bottom: auto; height: 2px; border: 0; border-radius: 2px; background: rgba(242,216,108,.32); }
+.timeline-points button.active::before { background: var(--goldlight); }
+.timeline-points button:focus-visible { outline: 1px solid var(--goldlight); outline-offset: 2px; }
+@media (max-width: 768px) { .timeline-visual { min-height: 0; gap: 6px; } .timeline-points button, .timeline-points button.active { width: 36px; height: 28px; } .timeline-points button::before, .timeline-points button.active::before { top: 13px; } }
